@@ -1,0 +1,12 @@
+<resources>
+    <string name="welcome_back">Chào mừng trở lại!</string>
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng kí</string>
+    <string name="continute">Tiếp tục</string>
+    <string name="start">Bắt đầu</string>
+    <string name="your_display_name">Tên hiện thị của bạn?</string>
+    <string name="name">Tên</string>
+    <string name="your_uid">Uid của bạn</string>
+    <string name="uid">UID</string>
+    <string name="create_accout">Tạo tài khoản</string>
+</resources>
